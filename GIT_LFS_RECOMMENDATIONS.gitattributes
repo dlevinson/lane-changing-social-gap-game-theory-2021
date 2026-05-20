@@ -1,0 +1,7 @@
+# Recommended Git LFS patterns for this shared source.
+# Review and merge these into the repository root .gitattributes before upload.
+
+files/social_gap_lane_changing_2021/**/*.png filter=lfs diff=lfs merge=lfs -text
+files/social_gap_lane_changing_2021/**/*.xlsx filter=lfs diff=lfs merge=lfs -text
+files/nass_cds_2005_public_source/**/*.sas7bdat filter=lfs diff=lfs merge=lfs -text
+files/nass_cds_2005_public_source/**/*.sas7bcat filter=lfs diff=lfs merge=lfs -text
